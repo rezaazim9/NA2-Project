@@ -1,0 +1,9 @@
+case,S0,K,T,r,sigma,q
+baseline_ATM,100,100,1.0,0.1,0.2,0.0
+short_maturity,100,100,0.1,0.05,0.2,0.0
+long_maturity,100,100,3.0,0.05,0.2,0.0
+low_volatility,100,100,1.0,0.05,0.1,0.0
+high_volatility,100,100,1.0,0.05,0.6,0.0
+deep_ITM_call,150,100,1.0,0.05,0.25,0.0
+deep_OTM_call,60,100,1.0,0.05,0.25,0.0
+dividend_yield,100,100,1.0,0.05,0.25,0.03
